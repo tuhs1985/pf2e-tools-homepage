@@ -19,11 +19,14 @@ export default function App() {
             >
               Crafting Tool
             </a>
-			            <a
+            <a
               className="hub-btn"
               href="https://pb2tp.tuhsrpg.com"
             >
               Pathbuilder 2e to Tableplop exporter
+            </a>
+            <a className="hub-btn" href="https://summary.tuhsrpg.com/">
+              Game Summary
             </a>
           </div>
         </div>

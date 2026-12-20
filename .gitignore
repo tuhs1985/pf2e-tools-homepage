@@ -11,3 +11,4 @@
 .env.local
 .env.*
 CNAME
+!public/CNAME
